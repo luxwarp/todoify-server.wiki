@@ -3,6 +3,6 @@
 Our public Todoify Server is open for anyone and is always using the latest version of [todoify-server](https://github.com/luxwarp/todoify-server)
 
 ## API documentation
-We have an API endpoint documentation hosted on Postman. This documentation is always up to date with the latest version of Todoify server
+We have an API endpoint documentation hosted on Postman. This documentation is always up to date with the latest version of Todoify server.
 
 [Read the documentation.](https://documenter.getpostman.com/view/1602420/S1Zz6UxQ?version=latest)
